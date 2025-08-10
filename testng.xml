@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoWebShop Suite" parallel="false">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="Login">
+        <groups>
+            <run>
+                <include name="login"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.kibo.automation.tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="SearchAndSelect">
+        <groups>
+            <run>
+                <include name="search"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.kibo.automation.tests.SearchAndSelectProductTest"/>
+        </classes>
+    </test>
+    <test name="AddToCartAndCheckout">
+        <groups>
+            <run>
+                <include name="cart"/>
+                <include name="checkout"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.kibo.automation.tests.AddToCartAndBuyNowTest"/>
+        </classes>
+    </test>
+</suite>
+
+
