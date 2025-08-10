@@ -1,22 +1,6 @@
-# Maven
 target/
-
-# Allure
 allure-results/
 allure-report/
-
-# IDE
 .idea/
 *.iml
-.project
-.classpath
-.settings/
-
-# OS
 .DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-
