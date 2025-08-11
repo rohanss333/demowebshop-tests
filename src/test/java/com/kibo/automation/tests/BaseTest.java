@@ -22,6 +22,7 @@ public abstract class BaseTest {
         driver.get(ConfigManager.get("baseUrl"));
     }
 
+e    
     @AfterMethod(alwaysRun = true)
     public void tearDown(ITestResult result) {
         if (!result.isSuccess()) {
